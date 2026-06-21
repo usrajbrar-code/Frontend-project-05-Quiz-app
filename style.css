@@ -1,0 +1,110 @@
+/* styles.css */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Improved font + smoother look */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Modern font */
+  background: linear-gradient(135deg, #a97979, #3f3f66); /* Gradient background instead of flat */
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Glassmorphism style container */
+.container {
+  width: 400px;
+  padding: 25px; /* Slightly increased padding for spacing */
+
+  background: rgba(255, 255, 255, 0.05); /* Glass effect */
+  backdrop-filter: blur(12px); /* Blur effect */
+  -webkit-backdrop-filter: blur(12px); /* Safari support */
+
+  border-radius: 15px; /* More rounded for modern UI */
+
+  border: 1px solid rgba(255, 255, 255, 0.1); /* Subtle border */
+
+  box-shadow: 
+    0 8px 25px rgba(0, 0, 0, 0.4), /* Outer shadow */
+    inset 0 0 10px rgba(255, 255, 255, 0.05); /* Inner glow */
+
+  text-align: center;
+}
+
+/* Better spacing for headings */
+h1,
+h2 {
+  margin-bottom: 20px;
+  letter-spacing: 1px; /* Cleaner typography */
+}
+
+/* Remove default list styles */
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+/* Modern list item (choice styling) */
+li {
+  background: rgba(255, 255, 255, 0.08); /* Glass-style background */
+  padding: 12px 15px; /* Bigger click area */
+  margin-bottom: 10px;
+
+  border-radius: 10px; /* Smooth corners */
+
+  border: 1px solid rgba(255, 255, 255, 0.15); /* Subtle border */
+
+  cursor: pointer;
+
+  transition: all 0.25s ease; /* Smooth animation */
+}
+
+/* Hover effect (interactive feel) */
+li:hover {
+  background: rgba(255, 255, 255, 0.15); /* Slight highlight */
+  transform: translateX(5px); /* Moves right slightly */
+}
+
+/* Click effect */
+li:active {
+  transform: scale(0.97); /* Press effect */
+}
+
+/* Selected state (use via JS) */
+li.selected {
+  background: linear-gradient(135deg, #00c6ff, #0072ff); /* Highlight selected */
+  border: none;
+  box-shadow: 0 4px 12px rgba(0, 198, 255, 0.4); /* Glow */
+}
+
+/* Modern button styling */
+button {
+  padding: 10px 12px; /* Slightly adjusted padding */
+
+  background: linear-gradient(135deg, #00c6ff, #0072ff); /* Gradient instead of flat */
+  border: none;
+  border-radius: 8px; /* Softer corners */
+
+  color: white;
+  font-weight: 500;
+
+  cursor: pointer;
+
+  transition: all 0.25s ease; /* Smooth animation */
+}
+
+/* Button hover animation */
+button:hover {
+  transform: translateY(-2px); /* Lift effect */
+  box-shadow: 0 6px 15px rgba(0, 198, 255, 0.4); /* Glow */
+}
+
+/* Hidden utility */
+.hidden {
+  display: none;
+}
